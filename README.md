@@ -65,6 +65,7 @@ erDiagram
         varchar status
         tinyint is_fraud
     }
+    ```
     
 ## Project Structure
 

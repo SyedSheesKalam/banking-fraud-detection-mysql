@@ -66,7 +66,6 @@ erDiagram
         tinyint is_fraud
     }
     ```
-    
 ## Project Structure
 
 ```text

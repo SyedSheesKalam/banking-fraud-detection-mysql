@@ -1,0 +1,16 @@
+merchant_id,merchant_name,category,country,is_high_risk
+1,Imtiaz Super Market,grocery,Pakistan,0
+2,Al-Fatah Store,grocery,Pakistan,0
+3,PSO Fuel Station,fuel,Pakistan,0
+4,Shell Pakistan,fuel,Pakistan,0
+5,K-Electric Bill Pay,utilities,Pakistan,0
+6,Foodpanda PK,food_delivery,Pakistan,0
+7,Daraz Online,ecommerce,Pakistan,0
+8,Khaadi Retail,apparel,Pakistan,0
+9,Aga Khan Pharmacy,healthcare,Pakistan,0
+10,Careem Ride,transport,Pakistan,0
+11,Metro Cash & Carry,wholesale,Pakistan,0
+12,Hafeez Center Tech,electronics,Pakistan,0
+13,Apex Crypto P2P,crypto_exchange,UAE,1
+14,CrownBet Online,gambling,Malta,1
+15,SwiftWire Intl,wire_transfer,UK,1

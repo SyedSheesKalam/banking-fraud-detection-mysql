@@ -1,0 +1,40 @@
+{
+  "customers": 40,
+  "merchants": 15,
+  "total_txns": 500,
+  "fraud_txns": 35,
+  "fraud_rate_pct": 7.0,
+  "total_vol_pkr": 14966462.79,
+  "fraud_vol_pkr": 6626596.61,
+  "fraud_vol_pct": 44.28,
+  "avg_normal_pkr": 17935.2,
+  "avg_fraud_pkr": 189331.33,
+  "median_normal_pkr": 14305.42,
+  "median_fraud_pkr": 146085.65,
+  "by_channel": [
+    {
+      "channel": "web",
+      "total_txns": 95,
+      "fraud_txns": 27,
+      "fraud_rate_pct": 28.42
+    },
+    {
+      "channel": "card_present",
+      "total_txns": 159,
+      "fraud_txns": 6,
+      "fraud_rate_pct": 3.77
+    },
+    {
+      "channel": "mobile_app",
+      "total_txns": 177,
+      "fraud_txns": 2,
+      "fraud_rate_pct": 1.13
+    },
+    {
+      "channel": "atm",
+      "total_txns": 69,
+      "fraud_txns": 0,
+      "fraud_rate_pct": 0.0
+    }
+  ]
+}

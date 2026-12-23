@@ -32,7 +32,39 @@ The dataset is deterministically generated (`analysis/generate_data.py`) so it s
 - **Web channel is highest risk:** 27 of the 35 fraud transactions happened on the `web` channel (**28.42%** fraud rate), compared to **3.77%** for `card_present` and **1.13%** for `mobile_app`.
 - **High value concentration:** Just **7.0%** of transactions account for **44.28%** of total PKR value lost to fraud.
 - **Large amount gap:** The median fraud transaction (**PKR 146,085.65**) is roughly **10× higher** than a normal transaction (**PKR 14,305.42**).
+## Database Schema (ERD)
 
+```mermaid
+erDiagram
+    CUSTOMERS ||--o{ TRANSACTIONS : makes
+    MERCHANTS ||--o{ TRANSACTIONS : receives
+
+    CUSTOMERS {
+        int customer_id PK
+        varchar full_name
+        varchar city
+        varchar account_type
+        decimal monthly_income
+    }
+    MERCHANTS {
+        int merchant_id PK
+        varchar merchant_name
+        varchar category
+        varchar country
+        tinyint is_high_risk
+    }
+    TRANSACTIONS {
+        int txn_id PK
+        int customer_id FK
+        int merchant_id FK
+        datetime txn_date
+        decimal amount
+        varchar channel
+        varchar city
+        varchar country
+        varchar status
+        tinyint is_fraud
+    }
 ## Project Structure
 
 ```text
